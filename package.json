@@ -1,0 +1,27 @@
+{
+  "name": "ai-brainstorming",
+  "version": "1.0.0",
+  "description": "AI-fueled NPC generator for tabletop RPG campaigns",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "nodemon server/server.js",
+    "client": "cd client && npm start",
+    "server": "nodemon server/server.js",
+    "build": "cd client && npm run build"
+  },
+  "keywords": ["rpg", "npc", "ai", "dnd", "campaign"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "openai": "^4.20.0",
+    "fs-extra": "^11.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
+
